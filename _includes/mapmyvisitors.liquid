@@ -1,22 +1,40 @@
 {% comment %}
-  MapMyVisitors 3D globe widget. Renders nothing until site.mapmyvisitors.d is set.
-  globe.js accepts w: a number of pixels, or "a" to use the parent column width.
-  Use a fixed pixel width so the globe stays small under the profile photo.
-  The script tag must keep id="mmvst_globe". Use https in the src.
+  MapMyVisitors icon in the homepage social row, plus a hidden tracking pixel.
+  globe.js does not render cleanly at icon size (visitor dots stay radius 10
+  for any width up to 100px, and the widget's click is hardcoded to the
+  MapMyVisitors homepage), so this uses a Font Awesome globe styled like the
+  other contact icons. Clicks go to the user's stats page.
+  The 1x1 map.png must stay in the document and not be display:none or
+  loading=lazy, or some browsers will skip the request and visits will not count.
 {% endcomment %}
-{% if site.mapmyvisitors.d %}
-  <div class="visitor-map mt-3">
-    <script
-      type="text/javascript"
-      id="mmvst_globe"
-      src="https://mapmyvisitors.com/globe.js?d={{ site.mapmyvisitors.d }}{% if site.mapmyvisitors.w %}&w={{ site.mapmyvisitors.w }}{% endif %}"
-    ></script>
-  </div>
+{% if site.mapmyvisitors.web_id %}
+  <a
+    href="https://mapmyvisitors.com/web/{{ site.mapmyvisitors.web_id }}"
+    title="Visitor map"
+    rel="external nofollow noopener"
+    target="_blank"
+  >
+    <i class="fa-solid fa-globe"></i>
+  </a>
+{% endif %}
+{% if site.mapmyvisitors.map_d %}
+  <img
+    class="visitor-map-pixel"
+    src="https://mapmyvisitors.com/map.png?d={{ site.mapmyvisitors.map_d }}&cl=ffffff"
+    alt=""
+    width="1"
+    height="1"
+    loading="eager"
+    decoding="async"
+  >
   <style>
-    .visitor-map {
-      width: 130px;
-      max-width: 140px;
-      overflow: hidden;
+    .visitor-map-pixel {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+      border: 0;
     }
   </style>
 {% endif %}

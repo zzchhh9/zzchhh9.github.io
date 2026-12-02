@@ -1,0 +1,23 @@
+{% comment %}
+  MapMyVisitors static map widget (image embed, not the animated script).
+  Renders nothing until site.mapmyvisitors.web_id and site.mapmyvisitors.d are set.
+  Create a widget for https://www.zecheng.uk at https://mapmyvisitors.com/add;
+  do not reuse another site's ids. The image request records a visit, so this
+  is not lazy-loaded.
+{% endcomment %}
+{% if site.mapmyvisitors.web_id and site.mapmyvisitors.d %}
+  {% assign mmv_cl = site.mapmyvisitors.cl | default: "ffffff" %}
+  {% assign mmv_w = site.mapmyvisitors.w | default: 190 %}
+  {% assign mmv_t = site.mapmyvisitors.t | default: "n" %}
+  <div class="visitor-map mt-3">
+    <a href="https://mapmyvisitors.com/web/{{ site.mapmyvisitors.web_id }}" title="Visitor map" rel="external nofollow noopener" target="_blank">
+      <img
+        src="https://mapmyvisitors.com/map.png?d={{ site.mapmyvisitors.d }}&cl={{ mmv_cl }}&w={{ mmv_w }}&t={{ mmv_t }}"
+        width="{{ mmv_w }}"
+        height="{{ mmv_w | times: 93 | divided_by: 190 }}"
+        alt="Map of recent visitors"
+        style="max-width: 100%; height: auto;"
+      >
+    </a>
+  </div>
+{% endif %}

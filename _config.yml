@@ -24,10 +24,10 @@ baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 # MapMyVisitors visitor map
 # -----------------------------------------------------------------------------
 # 3D globe widget. d is the widget key from globe.js?d=...
-# w can be a pixel width, or "a" to fit the parent column (globe.js supports this).
+# w is a pixel width (globe.js also accepts "a" to fit the parent column).
 mapmyvisitors:
   d: kFymWKEKSPwDd6PbpSweq8RcwSHArk_p7UotwQ2qcPw
-  w: a
+  w: 130
 
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR

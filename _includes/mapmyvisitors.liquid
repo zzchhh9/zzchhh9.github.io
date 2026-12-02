@@ -1,6 +1,7 @@
 {% comment %}
   MapMyVisitors 3D globe widget. Renders nothing until site.mapmyvisitors.d is set.
   globe.js accepts w: a number of pixels, or "a" to use the parent column width.
+  Use a fixed pixel width so the globe stays small under the profile photo.
   The script tag must keep id="mmvst_globe". Use https in the src.
 {% endcomment %}
 {% if site.mapmyvisitors.d %}
@@ -13,8 +14,8 @@
   </div>
   <style>
     .visitor-map {
-      width: 100%;
-      max-width: 260px;
+      width: 130px;
+      max-width: 140px;
       overflow: hidden;
     }
   </style>

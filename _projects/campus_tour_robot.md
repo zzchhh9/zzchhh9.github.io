@@ -1,11 +1,9 @@
 ---
-layout: project
+layout: page
 title: "Campus Tour Robot"
 date: 2024-06-15
 image: /assets/img/campus_robot_demo.gif
 alt_text: "Autonomous Campus Tour Guide Robot"
-project_url: https://github.com/zzczjh9/campus-tour-robot
-github_repo: zzczjh9/campus-tour-robot
 summary: "Award-winning autonomous robot with vision, voice, and cloud integration for campus tours"
 category: projects
 importance: 4
@@ -24,4 +22,3 @@ This project won the **Best Robotic Project Prize** at Imperial College for the 
 - **Cross-platform Control**: Flutter app for robot control with real-time weather sensing (GY-39/GPS)
 - **Cloud Infrastructure**: Deployed AWS EC2 cloud infrastructure with JWT-secured REST API, PostgreSQL, and ReactJS dashboard
 - **Voice Assistant**: Implemented RAG-enhanced voice assistant using OpenAI API with on-device MP3 playback via ESP32 I2S
-

@@ -4,37 +4,30 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Zecheng
-middle_name: 
+middle_name:
 last_name: Zhu
 contact_note: >
   Feel free to reach out for research collaborations or discussions about robotics and AI.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Undergraduate student in Electronic and Information Engineering at Imperial College London, passionate about robotics, machine learning, and embodied AI.
+  Master by Research student in AI and Machine Learning at Imperial College London, in the Scalable Whole-body Intelligent Robot Learning (SWIRL) Lab. Research in robotics and embodied AI.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: robotics, machine learning, embodied AI, reinforcement learning, Imperial College London, SWIRL Lab
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: favicon.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-url: https://zzczjh9.github.io # the base hostname & protocol for your site
-baseurl:  # the subpath of your site, e.g. /blog/. Leave blank for root
+url: https://www.zecheng.uk # the base hostname & protocol for your site
+baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 
 # -----------------------------------------------------------------------------
 # MapMyVisitors visitor map
 # -----------------------------------------------------------------------------
-# Static image widget. Create your own at https://mapmyvisitors.com/add
-# for https://www.zecheng.uk — do not reuse another site's ids.
-# The include renders nothing until both web_id and d are set.
-# web_id is the short id in https://mapmyvisitors.com/web/<web_id>
-# d is the widget key from the map.png?d=... parameter
+# 3D globe widget. d is the widget key from globe.js?d=...
+# w can be a pixel width, or "a" to fit the parent column (globe.js supports this).
 mapmyvisitors:
-  web_id:
-  d:
-  cl: "ffffff" # land colour
-  w: 190 # image width in px
-  t: n # n hides the pageview caption
+  d: kFymWKEKSPwDd6PbpSweq8RcwSHArk_p7UotwQ2qcPw
+  w: a
 
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
@@ -79,9 +72,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://www.zecheng.uk/assets/img/og.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -138,13 +131,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # External sources.
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -290,8 +277,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Zhu]
+  first_name: [Zecheng, Z.]
 
   style: apa
   locale: en

@@ -6,7 +6,7 @@ permalink: /
 
 profile:
   align: right
-  image: pic.jpg  # Change this to your new image filename
+  image: pic.jpg # Change this to your new image filename
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>London, United Kingdom</p>
@@ -27,13 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-
-
 Hii! I'm a Master by Research student in AI and Machine Learning at Imperial College London, supervised by [Prof. Stephen James](https://stepjam.github.io) at the [Scalable Whole-body Intelligent Robot Learning (SWIRL) Lab](https://www.swirl.uk/home). I completed my BEng in Electronic and Information Engineering at Imperial College London.
 
 Prior to this, I did research with Berkeley Hybrid Robotics Lab, and interned at PsiBot on reinforcement learning post-training.
-
-
 
 Find more in my [Curriculum Vitae](/assets/pdf/CV_Zecheng_Zhu.pdf).
 

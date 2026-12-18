@@ -9,7 +9,7 @@ last_name: Zhu
 contact_note: >
   Feel free to reach out for research collaborations or discussions about robotics and AI.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Master by Research student in AI and Machine Learning at Imperial College London, in the Scalable Whole-body Intelligent Robot Learning (SWIRL) Lab. Research in robotics and embodied AI.
+  Zecheng Zhu studies how robots learn from demonstrations and improve through practice at Imperial College London's SWIRL Lab.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -178,6 +178,9 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - assets/html/relativity.html
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -194,9 +197,12 @@ exclude:
   - package-lock.json
   - _pages/about_einstein.md
   - _pages/blog.md
-  - _pages/cv.md
+  - assets/json/resume.json
+  - assets/jupyter/blog.ipynb
+  - assets/pdf/cv.pdf
+  - assets/pdf/CV_Zecheng_Zhu-2.pdf
+  - assets/pdf/CV_Zecheng_Zhu__Full_-1.pdf
   - _pages/news.md
-  - _pages/publications.md
   - _pages/repositories.md
   - _pages/teaching.md
   - _pages/people.md
@@ -247,7 +253,8 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  # Sass already compresses main.css.
+  exclude: ["robots.txt", "assets/js/search/*.js", "assets/css/main.css"]
 
 # -----------------------------------------------------------------------------
 # Terser
@@ -375,7 +382,6 @@ imagemagick:
     - ".jpeg"
     - ".png"
     - ".tiff"
-    - ".gif"
   output_formats:
     webp: "-quality 85"
 
@@ -640,9 +646,8 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+# Render the public CV from _data/cv.yml, not the theme's example resume.
+jekyll_get_json: []
 
 jsonresume:
   - basics

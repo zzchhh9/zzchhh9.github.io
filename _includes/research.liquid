@@ -1,0 +1,27 @@
+{% assign papers = site.projects | where_exp: "project", "project.video" | sort: "importance" %}
+{% for paper in papers %}
+  <article class="row mb-4 research-item" id="{{ paper.video }}">
+    <div class="col-sm-4 mb-2">
+      <video class="w-100 rounded" muted loop playsinline controls preload="metadata"
+        aria-label="{{ paper.video_label }}" poster="{{ paper.img | relative_url }}"
+        src="{{ '/assets/video/' | append: paper.video | append: '.mp4' | relative_url }}"></video>
+    </div>
+    <div class="col-sm-8">
+      <h3 class="h5 mb-1"><a href="{{ paper.redirect | default: paper.url }}">{{ paper.paper_title | default: paper.title }}</a></h3>
+      <div class="small">{{ paper.authors }}</div>
+      <em class="small">{{ paper.status }}</em>
+      <p class="mt-1 mb-1">{{ paper.description }}</p>
+      {% for link in paper.links %}
+        <a href="{{ link[1] }}" class="mr-2">{{ link[0] }}</a>
+      {% endfor %}
+    </div>
+  </article>
+{% endfor %}
+<p class="small">* Equal contribution</p>
+<script>
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.research-item video').forEach(video => {
+      video.play().catch(() => {});
+    });
+  }
+</script>

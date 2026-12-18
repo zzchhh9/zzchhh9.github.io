@@ -15,7 +15,7 @@
       institution: Imperial College London
       year: Oct 2026 – Sep 2027
       description:
-        - Started October 2026 with Prof. Stephen James in the Scalable Whole-body Intelligent Robot Learning (SWIRL) Lab.
+        - "MRes thesis in the SWIRL Lab, supervised by Dr. Stephen James: learning from success and failure in humanoid manipulation."
     - title: BEng in Electronic and Information Engineering
       institution: Imperial College London
       year: Sep 2023 – Jun 2026
@@ -26,18 +26,18 @@
 - title: Publications
   type: time_table
   contents:
+    - title: Factored Q-Chunking
+      year: ICLR 2027
+      description:
+        - 'Zecheng Zhu*, Hongze Yu*, Stephen James (*equal contribution). Accepted, ICLR 2027. <a href="https://fqc.zecheng.uk/">Project</a> · <a href="https://fqc.zecheng.uk/assets/fqc_paper.pdf">Paper</a> · <a href="https://fqc.zecheng.uk/#code">Code and weights</a>'
+    - title: "BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation"
+      year: under review
+      description:
+        - Zexi Zhang*, Zecheng Zhu*, Zidong Chen, Zulkhuu Tuya, Stephen James (*equal contribution). Under review (arXiv:2610.07594).
     - title: "SafeYield: A Generalizable Recovery Framework for Safe Robot Manipulation"
       year: under review
       description:
         - Zecheng Zhu, Stephen James. Under review.
-    - title: "BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation"
-      year: under review
-      description:
-        - Zexi Zhang, Zecheng Zhu, Zidong Chen, Zulkhuu Tuya, Stephen James. Equal contribution between the first two authors. Under review.
-    - title: Factored Q-Chunking
-      year: under review
-      description:
-        - Zecheng Zhu, Hongze Yu, Stephen James. Equal contribution between the first two authors. Under review.
 
 - title: Research Experience
   type: time_table
@@ -46,25 +46,26 @@
       institution: Imperial College London
       year: Sep 2025 – Present
       description:
-        - Advisor Prof. Stephen James.
-        - "Factored Q-Chunking: the slow part of a robot commits for a full action chunk, the fast part re-plans halfway, and each critic scores only its executed actions. Online fine-tuning success 0.102 to 0.327 on an arm and hand, and 0.302 to 0.480 on a mobile base with two arms."
-        - "SafeYield: one module on a frozen policy that yields to a person and resumes the task. On 10 BiGym tasks, collisions 78.8% to 1.6% and success 57.6% to 75.6%."
-        - "BiGym 2.0: household-manipulation benchmark for a walking Unitree G1, with 20 tasks and 60 human virtual-reality demonstrations per task."
+        - Advisor Dr. Stephen James.
+        - "My goal is to help robots improve through practice after a few demonstrations, using only success or failure without human corrections or takeovers."
+        - "Factored Q-Chunking: with 32 candidates per decision, pooled success rose from 0.231 to 0.327 on DexJoCo. The BiGym difference (0.440 vs. 0.480) was within seed variation. On a Unitree G1, FQC pulled a tissue in 40/60 trials versus 28/60 across three checkpoints (20 trials each)."
+        - "BiGym 2.0: open-source humanoid household benchmark on Unitree G1 (20 tasks, 1,200 VR demos, frozen whole-body controller)."
+        - "SafeYield: a robot yields when a person approaches and resumes the interrupted task without retraining its policy."
     - title: Research Intern
       institution: PsiBot.AI
       year: Mar 2026 – Aug 2026
       description:
-        - Concurrent with SWIRL. Built a VLM critic for reinforcement-learning post-training of an in-house vision-language-action policy on a real dexterous-hand task, folding cardboard shipping boxes.
+        - Concurrent with SWIRL. Built a VLM critic for RL post-training of an in-house VLA on real dexterous-hand box folding (30% autonomous success, +50% throughput).
     - title: Hybrid Robotics Lab
       institution: University of California, Berkeley
       year: Jun 2025 – Oct 2025
       description:
-        - Part time. Trained one transformer locomotion policy spanning quadrupeds, bipeds, and humanoids over procedurally varied body shapes.
-    - title: Advisor Prof. Bo Tao
+        - Part time. Trained one transformer locomotion policy spanning quadrupeds, bipeds, and humanoids (G1, H1, A1, Cassie) over procedurally varied body shapes.
+    - title: Visiting Undergraduate Researcher
       institution: Huazhong University of Science and Technology
       year: Mar 2025 – Jun 2025
       description:
-        - Part time. Fine-tuned a Unitree G1 locomotion policy to remain standing under shoves of up to 50 N, and deployed it on the real robot.
+        - Advisor Prof. Bo Tao (part time). Fine-tuned a Unitree G1 locomotion policy to remain standing under shoves up to 50 N, and deployed it on the real robot.
 
 - title: Industry Experience
   type: time_table
@@ -74,7 +75,7 @@
       year: Jul 2025 – Oct 2025
       description:
         - Contributor to Lwlab, a large-scale robot simulation framework.
-        - Trained a PPO pick-and-place policy that deployed zero-shot on a real LeRobot arm.
+        - Trained a PPO pick-and-place policy deployed zero-shot on a real LeRobot arm.
 
 - title: Teaching
   type: time_table
@@ -83,15 +84,18 @@
       institution: Imperial College London
       year: 2025 – 2026
       description:
-        - Led Control Systems lab sessions and peer-tutored first-year mathematics.
+        - Led Control Systems lab sessions (drone control demos) and peer-tutored first-year mathematics.
 
 - title: Awards
   type: time_table
   contents:
+    - year: Nov 2026
+      items:
+        - "1st Place, AI Engine \"Reality Check\" Robotics Hackathon (London) — zero-shot sim-to-real manipulation deployment"
     - year: 2026
       items:
         - Department of Computing Corporate Partnership Programme Prize
-        - 4th place, RSS 2026 workshop challenge on post-training robot foundation models
+        - 4th Place, RSS 2026 Workshop Challenge on Post-Training Robot Foundation Models
     - year: 2024, 2025
       items:
         - Dean's List, Department of Electrical and Electronic Engineering, Imperial College London
@@ -103,10 +107,10 @@
   type: map
   contents:
     - name: Programming and ML
-      value: Python, C++, C, PyTorch, JAX, Git, LaTeX
+      value: Python, C++, C, PyTorch, JAX (Flax, Optax), Weights & Biases, Git, LaTeX
     - name: Methods
-      value: PPO, TD3, offline-to-online RL, diffusion and flow-matching policies, VLA post-training
+      value: PPO, TD3, offline-to-online & critic-only RL (CQN, CQN-AS, IQL, AWR, Q-chunking), diffusion & flow-matching policies, VLA post-training
     - name: Simulation and robotics
-      value: MuJoCo, BiGym, ManiSkill 3, RoboCasa, Isaac Lab, Gazebo, ROS
+      value: MuJoCo, MJX, BiGym, ManiSkill 3, RoboCasa, Isaac Lab / Isaac Sim, Gazebo, ROS
     - name: Hardware
-      value: LeRobot, Unitree G1
+      value: LeRobot (pi0.5), Unitree G1 + Inspire dexterous hand (FAST-LIO2 LiDAR SLAM, YOLOv8, ONNX)

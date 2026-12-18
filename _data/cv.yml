@@ -29,7 +29,7 @@
     - title: Factored Q-Chunking
       year: ICLR 2027
       description:
-        - 'Zecheng Zhu*, Hongze Yu*, Stephen James (*equal contribution). Accepted, ICLR 2027. <a href="https://fqc.zecheng.uk/">Project</a> · <a href="https://fqc.zecheng.uk/assets/fqc_paper.pdf">Paper</a> · <a href="https://fqc.zecheng.uk/#code">Code and weights</a>'
+        - 'Zecheng Zhu*, Hongze Yu*, Stephen James (*equal contribution). Accepted, ICLR 2027. <a href="https://fqc.zecheng.uk/">Project</a> · <a href="/assets/pdf/Factored_Q_Chunking.pdf">Paper</a> · <a href="https://fqc.zecheng.uk/#code">Code and weights</a>'
     - title: "BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation"
       year: under review
       description:

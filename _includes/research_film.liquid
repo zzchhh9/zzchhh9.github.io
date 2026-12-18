@@ -1,0 +1,19 @@
+<figure class="research-film" aria-label="{{ include.work.title }} preview">
+  <video width="720" height="480" muted loop playsinline controls preload="metadata"
+    aria-label="{{ include.work.video_label }}" poster="{{ include.work.poster | default: include.work.img | relative_url }}"
+    src="{{ '/assets/video/' | append: include.work.video | append: '-preview.mp4' | relative_url }}"></video>
+  <figcaption hidden>
+    <button type="button" class="film-play" aria-label="Play {{ include.work.title }} preview">
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+        <path d="M3 1L15 8 3 15Z"/>
+      </svg>
+    </button>
+    <button type="button" data-seek="0">{{ include.work.chapters[0] | default: 'Method' }}</button>
+    <button type="button" data-seek="{{ include.work.chapter_time | default: 3.4 }}">{{ include.work.chapters[1] | default: 'Demo' }}</button>
+    <button type="button" class="film-expand" aria-label="Fullscreen {{ include.work.title }} preview">
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <path d="M1 6V1H6M10 1H15V6M15 10V15H10M6 15H1V10"/>
+      </svg>
+    </button>
+  </figcaption>
+</figure>

@@ -909,8 +909,12 @@ html.transition,
 html.transition *,
 html.transition *:before,
 html.transition *:after {
-  transition: all 750ms !important;
+  transition: color 160ms, background-color 160ms, border-color 160ms !important;
   transition-delay: 0 !important;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none !important;
+  }
 }
 
 // Extra Markdown style (post Customization)

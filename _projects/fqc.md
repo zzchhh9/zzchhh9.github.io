@@ -4,13 +4,13 @@ title: Factored Q-Chunking
 description: A robot can keep its arm moving while its fingers adjust. FQC learns to score each part of the plan up to its next decision.
 status: Accepted, ICLR 2027
 authors: "<strong>Zecheng Zhu</strong>*, Hongze Yu*, Stephen James"
-img: assets/img/fqc.png
+img: assets/img/fqc-method.png
 video: fqc
-video_label: Unitree G1 pulls a tissue from a box, twice real speed
+video_label: Execution-matched critics followed by a Unitree G1 pulling a tissue from a box at 1.65 times real speed
 redirect: https://fqc.zecheng.uk/
 links:
   Project: https://fqc.zecheng.uk/
-  Paper: https://fqc.zecheng.uk/assets/fqc_paper.pdf
+  Paper: /assets/pdf/Factored_Q_Chunking.pdf
   Code and weights: https://fqc.zecheng.uk/#code
   Video: https://fqc.zecheng.uk/#robot
   BibTeX: https://fqc.zecheng.uk/#bibtex

@@ -6,7 +6,10 @@ paper_title: "BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for H
 authors: "Zexi Zhang*, <strong>Zecheng Zhu</strong>*, Zidong Chen, Zulkhuu Tuya, Stephen James"
 status: Under review
 video: bigym2
-video_label: Simulated Unitree G1 moves a plate between racks
+video_label: A simulated Unitree G1 moves a plate, then four views show plate transfer, block stacking, cupboard opening and dishwasher loading
+poster: assets/img/bigym2-poster.jpg
+chapters: [Move plate, Four tasks]
+chapter_time: 5
 links:
   Project: https://bigym2.github.io/
   arXiv: https://arxiv.org/abs/2610.07594

@@ -1,46 +1,44 @@
 ---
-layout: about
+layout: default
 title: about
 permalink: /
 
-profile:
-  align: right
-  image: pic.jpg
-  image_circular: false
-  more_info: >
-    <p>London, United Kingdom</p>
-    <p>zecheng.zhu@outlook.com</p>
-    <p>Imperial College London</p>
-
-selected_papers: false
-social: true
-
-announcements:
-  enabled: false
-  scrollable: true
-  limit: 5
-
-latest_posts:
-  enabled: false
-  scrollable: true
-  limit: 3
+portrait: pic.jpg
 ---
 
-**I want to build robots that learn from us and keep learning and teaching themselves without us.**
+{% assign socials = site.data.socials %}
+{% assign cv = site.pages | where: 'layout', 'cv' | first %}
+<header class="research-profile">
+  <div>
+    <h1>{{ site.first_name }} {{ site.last_name }}</h1>
+    <p class="affiliation">MRes in AI and Machine Learning &middot; Imperial College London</p>
+  </div>
+  <img src="{{ page.portrait | prepend: '/assets/img/' | relative_url | bust_file_cache }}" alt="Zecheng Zhu with his dog" width="208" height="208" fetchpriority="high">
+  <div class="research-intro">
+    <p>I want to build robots that learn from a few demonstrations and keep improving on their own.</p>
+    <p>I study reinforcement learning for humanoid manipulation with <a href="https://stepjam.github.io">Dr. Stephen James</a> in the <a href="https://www.swirl.uk/home">SWIRL Lab</a>.</p>
+  </div>
+  <div class="resource-links">
+    <a href="mailto:{{ socials.email }}">Email</a>
+    <a href="{{ cv.cv_pdf | prepend: '/assets/pdf/' | relative_url }}">CV (PDF)</a>
+    <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}">Google Scholar</a>
+    <a href="https://github.com/{{ socials.github_username }}">GitHub</a>
+    <a href="https://www.linkedin.com/in/{{ socials.linkedin_username }}/">LinkedIn</a>
+  </div>
+</header>
 
-I am an MRes student in Artificial Intelligence and Machine Learning at Imperial College London. I work with [Dr. Stephen James](https://stepjam.github.io) in the [SWIRL Lab](https://www.swirl.uk/home) on reinforcement learning and humanoid manipulation.
+<h2 class="section-heading">Selected Research</h2>
+{% include research.liquid %}
+
+<h2 class="section-heading">Recent News</h2>
+{% assign updates = site.news | where: "inline", true | sort: "date" | reverse %}
+{% for item in updates limit: 2 %}
+<p class="news-line"><time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time><span>{{ item.content | remove: '<p>' | remove: '</p>' }}</span></p>
+{% endfor %}
+
+<h2 class="section-heading">Education &amp; Experience</h2>
 
 I completed my BEng in Electronic and Information Engineering at Imperial (First Class Honours, top 5%). I previously interned at PsiBot.AI and Lightwheel AI and worked on robot locomotion at UC Berkeley’s Hybrid Robotics Lab and HUST.
 
-[Curriculum vitae (PDF)]({{ '/assets/pdf/CV_Zecheng_Zhu.pdf' | relative_url }})
-
-<div class="clearfix"></div>
-
-<h2 class="mt-3">News</h2>
-{% assign updates = site.news | where: "inline", true | sort: "date" | reverse %}
-{% for item in updates limit: 2 %}
-  <p class="mb-1"><strong>{{ item.date | date: '%b %Y' }}</strong> &mdash; {{ item.content | remove: '<p>' | remove: '</p>' }}</p>
-{% endfor %}
-
-<h2 class="mt-4 mb-3">Selected Research</h2>
-{% include research.liquid %}
+<h2 class="section-heading">Contact</h2>
+<p class="contact-line"><a href="mailto:{{ socials.email }}">{{ socials.email }}</a> &middot; London, United Kingdom {% include mapmyvisitors.liquid %}</p>

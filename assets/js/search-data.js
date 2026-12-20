@@ -35,7 +35,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/best_project_award/";
-            },},{id: "news-our-swirl-team-won-the-ai-engine-reality-check-robotics-hackathon-in-london",
+            },},{id: "news-released-bigym-2-0-arxiv-a-20-task-humanoid-household-manipulation-benchmark-on-the-unitree-g1",
+          title: 'Released BiGym 2.0 (arXiv), a 20-task humanoid household manipulation benchmark on the Unitree...',
+          description: "",
+          section: "News",},{id: "news-our-swirl-team-won-the-ai-engine-reality-check-robotics-hackathon-in-london",
           title: 'Our SWIRL team won the AI Engine “Reality Check” Robotics Hackathon in London....',
           description: "",
           section: "News",},{id: "news-factored-q-chunking-accepted-at-iclr-2027",

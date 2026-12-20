@@ -6,7 +6,7 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #{$white-color};
+  --global-bg-color: #fcfcfa;
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #19232f;
   --global-text-color-light: #566474;
@@ -18,8 +18,8 @@
   --global-footer-text-color: #{$grey-color-light};
   --global-footer-link-color: #{$white-color};
   --global-distill-app-color: #{$grey-color};
-  --global-divider-color: #dce3eb;
-  --global-card-bg-color: #{$white-color};
+  --global-divider-color: #e2e0d9;
+  --global-card-bg-color: #fcfcfa;
   --global-highlight-color: #{$red-color-dark};
   --global-back-to-top-bg-color: rgba(
     #{color.channel($black-color, "red", $space: rgb)},

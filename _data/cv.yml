@@ -47,7 +47,7 @@
       year: Sep 2025 – Present
       description:
         - Advisor Dr. Stephen James.
-        - "My goal is to help robots improve through practice after a few demonstrations, using only success or failure without human corrections or takeovers."
+        - "I want to build robots that learn from us and keep learning and teaching themselves without us."
         - "Factored Q-Chunking: with 32 candidates per decision, pooled success rose from 0.231 to 0.327 on DexJoCo. The BiGym difference (0.440 vs. 0.480) was within seed variation. On a Unitree G1, FQC pulled a tissue in 40/60 trials versus 28/60 across three checkpoints (20 trials each)."
         - "BiGym 2.0: open-source humanoid household benchmark on Unitree G1 (20 tasks, 1,200 VR demos, frozen whole-body controller)."
         - "SafeYield: a robot yields when a person approaches and resumes the interrupted task without retraining its policy."

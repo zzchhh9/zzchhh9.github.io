@@ -11,7 +11,8 @@ redirect: https://fqc.zecheng.uk/
 links:
   Project: https://fqc.zecheng.uk/
   Paper: /assets/pdf/Factored_Q_Chunking.pdf
-  Code and weights: https://fqc.zecheng.uk/#code
+  arXiv: https://arxiv.org/abs/2612.30343
+  Code: https://github.com/zzchhh9/factored-q-chunking
   Video: https://fqc.zecheng.uk/#robot
   BibTeX: https://fqc.zecheng.uk/#bibtex
 importance: -3

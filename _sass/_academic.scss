@@ -163,7 +163,14 @@ a:hover {
   font-size: 1rem;
 
   a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
     padding: 0.13rem 0;
+  }
+
+  .link-icon {
+    flex-shrink: 0;
   }
 }
 
@@ -304,6 +311,12 @@ a:hover {
 
   p {
     font-size: 1rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .resource-links {
+    font-size: 0.94rem;
+    gap: 0.1rem 0.85rem;
   }
 }
 

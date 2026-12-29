@@ -51,7 +51,7 @@ ninja.data = [{
               window.location.href = "/projects/adaptive_navigation/";
             },},{id: "projects-bigym-2-0",
           title: 'BiGym 2.0',
-          description: "BiGym 2.0 tests how well humanoid robots handle 20 household tasks, from moving a plate to opening a cupboard.",
+          description: "BiGym 2.0 is a benchmark of 20 household tasks on a simulated Unitree G1, with 1,200 human VR demonstrations. It compares learned policies with programs written by coding agents.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/bigym2/";
             },},{id: "projects-campus-tour-robot",

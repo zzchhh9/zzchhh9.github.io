@@ -60,3 +60,18 @@ document.querySelectorAll(".research-film").forEach((film) => {
   film.querySelector("figcaption").hidden = false;
   update();
 });
+
+// Star counts stay hidden unless GitHub answers.
+document.querySelectorAll(".repo-stars[data-repo]").forEach(async (link) => {
+  try {
+    const response = await fetch(`https://api.github.com/repos/${link.dataset.repo}`);
+    if (!response.ok) return;
+    const { stargazers_count: count } = await response.json();
+    if (!count) return;
+    link.textContent = `★ ${count.toLocaleString("en")}`;
+    link.setAttribute("aria-label", `${count} GitHub stars`);
+    link.hidden = false;
+  } catch {
+    // Offline or blocked: leave the count hidden.
+  }
+});

@@ -18,6 +18,9 @@
             {{- link[0] -}}
           </a>
         {% endfor %}
+        {% if paper.stars %}
+          <a class="repo-stars" href="https://github.com/{{ paper.stars }}/stargazers" data-repo="{{ paper.stars }}" hidden></a>
+        {% endif %}
       </div>
     </div>
   </article>

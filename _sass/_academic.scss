@@ -172,6 +172,15 @@ a:hover {
   .link-icon {
     flex-shrink: 0;
   }
+
+  .repo-stars {
+    color: var(--global-text-color-light);
+    font-weight: 500;
+
+    &[hidden] {
+      display: none;
+    }
+  }
 }
 
 .section-heading, .projects h2.category {

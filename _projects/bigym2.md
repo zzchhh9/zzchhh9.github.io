@@ -1,15 +1,16 @@
 ---
 layout: page
 title: BiGym 2.0
-description: BiGym 2.0 tests how well humanoid robots handle 20 household tasks, from moving a plate to opening a cupboard.
+description: BiGym 2.0 is a benchmark of 20 household tasks on a simulated Unitree G1, with 1,200 human VR demonstrations. It compares learned policies with programs written by coding agents.
 paper_title: "BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation"
 authors: "Zexi Zhang*, <strong>Zecheng Zhu</strong>*, Zidong Chen, Zulkhuu Tuya, Stephen James"
 status: Under review
 video: bigym2
-video_label: A simulated Unitree G1 moves a plate, then four views show plate transfer, block stacking, cupboard opening and dishwasher loading
+video_label: The camera flies past simulated Unitree G1 robots doing household tasks, then rises to show all 20 BiGym 2.0 tasks at once
 poster: assets/img/bigym2-poster.jpg
-chapters: [Move plate, Four tasks]
-chapter_time: 5
+chapters: [Fly-through, All 20 tasks]
+chapter_time: 6
+stars: swirl-uk/BiGym2
 links:
   Project: https://bigym2.github.io/
   arXiv: https://arxiv.org/abs/2610.07594
